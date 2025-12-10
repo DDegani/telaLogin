@@ -1,21 +1,59 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 
 <head>
+
+    <link rel="stylesheet" href="cdn.jsdelivr.net">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <title>Login SGP</title>
+
 </head>
 
-<body>
+<main id="tela-login-registro">
 
-    <div class="caixaLogin">
-        <label for="login">Login</label>
-        <input type="login">
-        <label for="password">Senha</label>
-        <input type="password">
+    <div class="interface">
+
+        <section class="tela-login">
+
+            <h1> Faça seu <span>login</span></h1>
+
+            <form action="#">
+
+                <input type="email" name="email" id="email" placeholder="Seu e-mail">
+                <input type="senha" name="senha" id="senha" placeholder="Insira sua senha">
+                <a href="#">Esqueceu a senha?</a>
+                <input type="submit" value="Fazer Login">
+
+            </form>
+
+            <article class="opt-login">
+                <p>Ou faça login usando?</p>
+                <div class="btn-opt-login">
+                    <button><img src="icons8-ms-outlook-48.png" alt="Logotipo Outlook"></button>
+                    <button><img src="govbr logo.png" alt="Logotipo Gov"></button>
+                </div>
+
+            </article>
+
+            <article class="txt-criar-conta-login">
+                <p>Não tem conta? <a href="#" id="btn-registro">Crie uma agora!</a></p>
+            </article>
+
+        </section>
+       
+        <section class="img-decoracao img-login"></section>
+
     </div>
-    
+
+</main>
+
+
 </body>
 
 </html>
